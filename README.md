@@ -1,1 +1,0 @@
-# Proyecto-reportes-de-mobiliario-defectuoso-bueno

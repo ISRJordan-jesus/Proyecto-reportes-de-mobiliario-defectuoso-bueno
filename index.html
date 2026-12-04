@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <script>
+        function cc(color){
+            document.getElementById("nombre").style.backgroundColor=color
+        }
+        function rc(color){
+            document.getElementById("nombre").style.backgroundColor=color
+        }
+        function cc1(color){
+            document.getElementById("grupo").style.backgroundColor=color
+        }
+        function rc1(color){
+            document.getElementById("grupo").style.backgroundColor=color
+        }
+        function cc2(color){
+            document.getElementById("fecha").style.backgroundColor=color
+        }
+        function rc2(color){
+            document.getElementById("fecha").style.backgroundColor=color
+        }
+        function cc3(color){
+            document.getElementById("ubicacion").style.backgroundColor=color
+        }
+        function rc3(color){
+            document.getElementById("ubicacion").style.backgroundColor=color
+        }
+        function cc4(color){
+            document.getElementById("mobiliario").style.backgroundColor=color
+        }
+        function rc4(color){
+            document.getElementById("mobiliario").style.backgroundColor=color
+        }
+        function cc5(color){
+            document.getElementById("descripcion").style.backgroundColor=color
+        }
+        function rc5(color){
+            document.getElementById("descripcion").style.backgroundColor=color
+        }
+        function bien(){
+            alert("datos guardados correctamente :)")
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="row header-row">
+            <div class="col s12 m10 offset-m1 l8 offset-l2">
+                <div class="card card-panel light-green lighten-5">
+                    <div class="card-content">
+                        <span class="card-title card-panel light-green lighten-3 black-text"><h5>Reporte de Mobiliario Escolar Defectuoso</h5></span>
+                        <p>Llena los siguientes datos para reportar algún daño en las instalaciones o muebles de la escuela.</p>
+
+                        <form action="#" method="post">
+
+                            
+                            <h5>Datos de quien reporta</h5>
+
+                            <div class="row">
+                                <div class="input-field col s12">
+                                    <label for="nombre"><samp class="black-text">Nombre completo:</samp></label><br><br>
+                                    <input type="text" id="nombre" name="nombre" required onmouseover="cc('rgb(238, 255, 235)')" onmouseout="rc('rgb(201, 201, 201)')">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="input-field col s12 m6">
+                                    <label for="grupo"><samp class="black-text">Grupo:</samp></label><br><br>
+                                    <input type="text" id="grupo" name="grupo" placeholder="Ej. 301" required onmouseover="cc1('rgb(238, 255, 235)')" onmouseout="rc1('rgb(201, 201, 201)')">
+                                </div>
+
+                                <div class="input-field col s12 m6">
+                                    <label for="fecha"><samp class="black-text">Fecha del reporte:</samp></label><br><br>
+                                    <input type="date" id="fecha" name="fecha" required onmouseover="cc2('rgb(238, 255, 235)')" onmouseout="rc2('rgb(201, 201, 201)')">
+                                </div>
+                            </div>
+
+                            <!-- Datos del mobiliario -->
+                            <h5>Información del mobiliario dañado</h5>
+
+                            <div class="row">
+                                <div class="input-field col s12">
+                                    <label for="ubicacion"><samp class="black-text">Ubicación (Salón, laboratorio o área):</samp></label><br><br>
+                                    <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej. Salón 12, Laboratorio de Cómputo" required onmouseover="cc3('rgb(238, 255, 235)')" onmouseout="rc3('rgb(201, 201, 201)')">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="input-field col s12">
+                                    <label for="mobiliario"><samp class="black-text">Tipo de mobiliario:</samp></label><br><br>
+                                    <select id="mobiliario" name="mobiliario" class="browser-default" onmouseover="cc4('rgb(238, 255, 235)')" onmouseout="rc4('rgb(201, 201, 201)')">
+                                        <option value="butaca">Butaca / Silla</option>
+                                        <option value="mesa">Mesa / Escritorio</option>
+                                        <option value="pizarron">Pizarrón</option>
+                                        <option value="computadora">Equipo de cómputo</option>
+                                        <option value="ventana_puerta">Ventana o Puerta</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col s12">
+                                    <label><samp class="black-text">Nivel de gravedad del daño:</samp></label><br><br>
+                                    <p>
+                                        <label>
+                                            <input type="radio" id="leve" name="gravedad" value="leve" checked />
+                                            <span class="black-text">Leve (se puede seguir usando)</span>
+                                        </label>
+                                    </p>
+                                    <p>
+                                        <label>
+                                            <input type="radio" id="moderado" name="gravedad" value="moderado" />
+                                            <span class="black-text">Moderado (requiere reparación pronto)</span>
+                                        </label>
+                                    </p>
+                                    <p>
+                                        <label>
+                                            <input type="radio" id="urgente" name="gravedad" value="urgente" />
+                                            <span class="black-text">Urgente (es peligroso o no sirve)</span>
+                                        </label>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="input-field col s12">
+                                    <label for="descripcion"><span class="black-text">Descripción del problema:</span></label><br><br>
+                                    <textarea id="descripcion" name="descripcion" class="materialize-textarea" placeholder="Explica brevemente qué le pasó al mueble..." required onmouseover="cc5('rgb(238, 255, 235)')" onmouseout="rc5('rgb(201, 201, 201)')"></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Botones Materialize -->
+                            <div class="row">
+                                <div class="col s12">
+                                    <button class="btn waves-effect waves-light" type="submit" onclick="bien()">Enviar Reporte</button>
+                                    <button class="btn waves-effect waves-light grey lighten-1 black-text" type="reset">Limpiar Formulario</button>
+            
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+#nombre{
+background-color: rgb(201, 201, 201);
+}
+#grupo{
+background-color: rgb(201, 201, 201);
+}
+#fecha{
+background-color: rgb(201, 201, 201);
+}
+#ubicacion{
+background-color: rgb(201, 201, 201);
+}
+#mobiliario{
+background-color: rgb(201, 201, 201);
+}
+#descripcion{
+    background-color: rgb(201, 201, 201);
+}
+
+        .header-row {
+           
+            background-image: url('151852.png');
+            
+           
+            background-size: contain; 
+            background-position: right; 
+            background-repeat: no-repeat; 
+            
+           
+            min-height: 700px;
+            
+           
+            opacity: 0.8; 
+            
+            
+            display: flex;
+            align-items: center; 
+            justify-content: center; 
+            margin-bottom: 0; 
+        }
+
+body{
+    background-color: rgb(167, 255, 193);
+}
+    
